@@ -1,103 +1,89 @@
+Updated with iMovie and Fork, and removed the apps you no longer use.
+
 # My favorite macOS apps
 
-A personal collection of Mac apps that I genuinely enjoy using.
+A personal collection of Mac apps that I genuinely enjoy and use regularly.
 
-This isn't meant to be a complete directory of everything available for macOS. For much larger collections, take a look at:
+This isn't intended to be another enormous directory of every app available for macOS. For larger collections, take a look at:
 
 * [awesome-mac](https://github.com/jaywcjlove/awesome-mac)
 * [awesome-macOS](https://github.com/iCHAIT/awesome-macOS)
 
 ## A few rules
 
-* I only include apps that I use and genuinely like
+* I only include apps that I actually use
+* I only include apps that I genuinely like
 * I try to keep the list useful rather than enormous
-* This is a personal list, so contributions aren't open
-* Apps may disappear when I stop using them
+* This is a personal list, so I'm not accepting contributions
 
 ## My apps
 
-A little self-promotion first. These are macOS apps I've built and continue to maintain.
+A little self-promotion first. These are the macOS apps I've built and continue to maintain.
 
-* [Email Me – Voice Notes](https://www.emailmeapp.net) – Capture text or audio notes in seconds, transcribe them, and send everything directly to your inbox
+* [Email Me – Voice Notes](https://www.emailmeapp.net) – Capture text and audio notes in seconds, transcribe them, and send everything directly to your inbox
 * [Digital Photo Frame App](https://www.digitalphotoframeapp.com) – Turn your Mac, iPhone, iPad, or Apple TV into a customizable digital photo frame
 
-## Everyday utilities
+## Utilities
 
-Small apps that make using a Mac noticeably better.
+Small apps that make using my Mac easier.
 
-* [Raycast](https://www.raycast.com) – A fast and extensible alternative to Spotlight for launching apps, running commands, searching, and automating tasks
-* [Caffeine](https://intelliscapesolutions.com/apps/caffeine) – Keeps your Mac awake when you don't want the display to dim or the computer to sleep
-* [iStat Menus](https://bjango.com/mac/istatmenus/) – Detailed system monitoring directly from the menu bar
-* [Bartender](https://www.macbartender.com) – Organizes and hides menu bar icons
-* [CleanShot X](https://cleanshot.com) – Screenshots, screen recordings, annotations, scrolling captures, and quick sharing
-* [Rectangle](https://rectangleapp.com) – Move and resize windows using keyboard shortcuts or screen edges
-* [Maccy](https://maccy.app) – A lightweight and searchable clipboard history
-* [AppCleaner](https://freemacsoft.net/appcleaner/) – Thoroughly removes applications and their leftover files
-* [DaisyDisk](https://daisydiskapp.com) – Makes it easy to understand what's using all your disk space
-* [Keka](https://www.keka.io/) – A powerful and straightforward file archiver
+* [Caffeine](https://intelliscapesolutions.com/apps/caffeine) – Keeps my Mac awake when I don't want the screen to dim or the computer to sleep
 * [The Unarchiver](https://macpaw.com/the-unarchiver) – Opens almost any archive format
-* [Parcel](https://parcelapp.net) – Tracks deliveries from multiple couriers in one place
-* [VLC](https://www.videolan.org/vlc/) – Plays almost any audio or video format
+* [AppCleaner](https://freemacsoft.net/appcleaner/) – Removes applications and their leftover files
+* [Keka](https://www.keka.io/) – A simple and powerful file archiver
 * [Transmission](https://transmissionbt.com) – A fast and lightweight BitTorrent client
-* [KnockKnock](https://objective-see.org/products/knockknock.html) – Shows software that has installed itself persistently on your Mac
-* [Anki](https://apps.ankiweb.net/) – Powerful flashcards built around spaced repetition
-* [KeyCastr](https://github.com/keycastr/keycastr) – Displays your keystrokes during demos and screen recordings
+* [KnockKnock](https://objective-see.org/products/knockknock.html) – Shows software that has installed itself persistently on my Mac
+* [KeyCastr](https://github.com/keycastr/keycastr) – Displays keystrokes during demonstrations and screen recordings
+
+## Privacy and security
+
+* [Bitwarden](https://bitwarden.com) – My password manager for storing and synchronizing passwords securely
+* [Proton VPN](https://protonvpn.com) – A privacy-focused VPN for securing my internet connection
+* [GPG Suite](https://gpgtools.org/) – Tools for encrypting and signing emails and files
 
 ## AI
 
-These have become part of my regular development and writing workflow.
+AI tools have become a regular part of my development, writing, and research workflow.
 
-* [ChatGPT](https://openai.com/chatgpt/download/) – Useful for brainstorming, writing, research, debugging, and working through technical problems
-* [Claude](https://claude.com/download) – Great for coding, reviewing large documents, exploring ideas, and working through complex tasks
+* [ChatGPT](https://chatgpt.com/download/) – Useful for coding, brainstorming, research, writing, and working through ideas
+* [Claude](https://claude.com/download) – Great for coding, reviewing larger documents, and exploring complex problems
+* [Handy](https://handy.computer/) – A local speech-to-text app that lets me dictate into almost any text field
 
 ## Development
 
-I haven't included command-line tools here. That's a completely different list.
+Command-line utilities aren't included here. That could be a completely separate list.
 
 * [Xcode](https://developer.apple.com/xcode/) – Apple's development environment for building apps across its platforms
-* [Visual Studio Code](https://code.visualstudio.com) – A flexible and extensible code editor
-* [IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea/) – JetBrains' full-featured IDE for Java and many other languages
-* [SourceTree](https://www.sourcetreeapp.com) – A visual Git client for macOS and Windows
+* [iTerm2](https://iterm2.com/) – My preferred terminal app for macOS
+* [Fork](https://git-fork.com/) – A fast and friendly Git client for Mac
 * [Postman](https://www.postman.com) – Build, test, document, and debug APIs
-* [Proxyman](https://proxyman.io) – A polished native HTTP debugging proxy
+* [Proxyman](https://proxyman.io) – A native HTTP debugging proxy for macOS
 * [Cyberduck](https://cyberduck.io) – Connects to servers and cloud storage services
+* [Astro](https://tryastro.app/) – My App Store optimization tool for researching keywords and tracking app rankings
 * [TableTool](https://github.com/jakob/TableTool) – A simple native CSV editor
 * [MDB / ACCDB Viewer](https://eggerapps.at/mdbviewer/) – Opens Microsoft Access databases on macOS
-* [Hex Fiend](https://hexfiend.com) – A fast hex editor designed for large files
-* [Hopper Disassembler](https://www.hopperapp.com) – Disassemble, decompile, and debug applications
-* [Wireshark](https://www.wireshark.org) – Inspect and analyze network traffic
+* [VirtualBox](https://www.virtualbox.org) – Runs virtual machines on my Mac
 * [Bit Slicer](https://github.com/zorgiepoo/bit-slicer/) – A memory scanner and game trainer for macOS
-* [VirtualBox](https://www.virtualbox.org) – Run virtual machines on your Mac
+* [Hex Fiend](https://hexfiend.com) – A fast hex editor that works well with large files
+* [Hopper Disassembler](https://www.hopperapp.com) – Disassembles, decompiles, and debugs applications
+* [Wireshark](https://www.wireshark.org) – Inspects and analyzes network traffic
 
-## Design and media
+## Design and video
 
-I'm not a full-time designer, so I prefer tools that are powerful without being unnecessarily complicated.
+I prefer tools that are simple, focused, and easy to use.
 
-* [Pixelmator Pro](https://www.pixelmator.com/pro/) – A capable and approachable image editor built specifically for Mac
-
-## Apple's apps
-
-Many of Apple's included apps are easy to overlook. Several of them are still among the best options for everyday tasks.
-
-* [Notes](https://support.apple.com/guide/notes) – Notes, documents, scans, links, images, and quick ideas
-* [Reminders](https://support.apple.com/guide/reminders) – To-do lists, recurring tasks, groceries, and project tracking
-* [Mail](https://support.apple.com/guide/mail) – A clean email client with deep macOS integration
-* [Calendar](https://support.apple.com/guide/calendar) – Meetings, appointments, shared calendars, and reminders
-* [Photos](https://www.apple.com/macos/photos/) – Organize, edit, search, and sync photos and videos
-* [Books](https://support.apple.com/guide/books) – Read ebooks, PDFs, and audiobooks
-* [Dictionary](https://support.apple.com/guide/dictionary) – Look up definitions, synonyms, and reference information
-* [Music](https://support.apple.com/guide/music) – Manage a music library and use Apple Music
-* [Preview](https://support.apple.com/guide/preview) – View, annotate, sign, combine, and edit PDFs and images
-* [Terminal](https://support.apple.com/guide/terminal) – Direct access to the Unix foundations of macOS
-* [Digital Color Meter](https://support.apple.com/guide/digital-color-meter) – Inspect the exact color of anything displayed on the screen
+* [Rotato](https://rotato.app/) – Creates animated 3D device mockups for apps, websites, and promotional videos
+* [iMovie](https://www.apple.com/imovie/) – A simple video editor for creating and polishing videos on Mac
 
 ## Browsing
 
-I regularly switch browsers and haven't found one that I love enough to include here. These companion tools are still useful:
-
+* [Arc](https://arc.net/) – My main web browser
 * [AdBlock](https://getadblock.com) – Blocks intrusive advertisements and pop-ups
-* [Ghostery](https://www.ghostery.com) – Blocks trackers and provides more control over website privacy
-* [BookMacster](https://www.sheepsystems.com/products/bookmacster.html) – Organizes and synchronizes bookmarks between browsers
+
+## Media
+
+* [VLC](https://www.videolan.org/vlc/) – Plays almost any audio or video format
+* [Apple Podcasts](https://support.apple.com/guide/podcasts/welcome/mac) – The Apple app I use for following and listening to podcasts
 
 ## License
 
