@@ -48,6 +48,7 @@ AI tools have become a regular part of my development, writing, and research wor
 * [ChatGPT](https://chatgpt.com/download/) – Useful for coding, brainstorming, research, writing, and working through ideas
 * [Claude](https://claude.com/download) – Great for coding, reviewing larger documents, and exploring complex problems
 * [Handy](https://handy.computer/) – A local speech-to-text app that lets me dictate into almost any text field
+* [ReMynd](https://remyndai.com/) – macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support
 
 ## Development
 
